@@ -2,13 +2,13 @@
 ![Proxmox VE](https://img.shields.io/badge/Proxmox-VE-E57000?logo=proxmox&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-Server-FCC624?logo=linux&logoColor=black)
 ![Virtualization](https://img.shields.io/badge/Virtualization-KVM-blue)
-![Runbook](https://img.shields.io/badge/Type-Runbook-informational)
 ![Status](https://img.shields.io/badge/Status-Production--Ready-success)
 ![Standalone](https://img.shields.io/badge/Scope-Standalone%20Node-blueviolet)
 ![No--Corosync](https://img.shields.io/badge/Cluster-No%20Corosync-lightgrey)
 
 Ao me deparar com um erro visível no Server View do Proxmox VE, onde um membro da equipe tentou renomear o PVE, vivenciamos **que não é suportada renomeação de node (nó) em produção** quando a tentativa e alterar o hostname do sistema.
 Resolvi então documentar as decições e procedimentos que executei para solucionar o problema.
+Vale lembrar que este erro foi vivenciado em uma ambiente sem cluster, pois foi em um servidor pequeno.
 
 ## 🎯 Objetivo
 
@@ -19,9 +19,9 @@ Resolvi então documentar as decições e procedimentos que executei para soluci
 
 ---
 
-## 📚 Wiki – Runbooks Disponíveis
+## 📚 Wiki – Detalhes do erro e procedimentos de correção.
 
-A documentação completa está organizada na **Wiki do GitHub**, separada por temas e etapas operacionais.
+A documentação completa está organizada na **Wiki do GitHub**, separada por temas e etapas operacionais vividas durante a análise e correção dos erros encontrados.
 
 ### 🧠 Incidentes e Correções
 - 🔗 [Ghost Node — Rename Incorreto de Node](../../wiki/Ghost-Node-%E2%80%94-Rename-Incorreto-de-Node)
@@ -29,13 +29,13 @@ A documentação completa está organizada na **Wiki do GitHub**, separada por t
 - 🔗 [Procedimento de Correção](../../wiki/Procedimento-de-Correcao)
 
 ### ⚠️ Erros e Comportamentos Comuns
-- 🔗 [Erros Comuns e Explicações](../../wiki/Erros-Comuns)
+- 🔗 [Erros Comuns e Explicações](../../wiki/Erros-Comuns-e-Explicações)
 
 ### ✅ Validação e Pós-Incidente
-- 🔗 [Validação e Pós-Correção](../../wiki/Validacao-e-Pos-Correcao)
+- 🔗 [Validação e Pós-Correção](../../wiki/Validação-e-Pós-Correção)
 
 ### 🛡️ Boas Práticas
-- 🔗 [Boas Práticas e Prevenção](../../wiki/Boas-Praticas)
+- 🔗 [Boas Práticas e Prevenção](../../wiki/Boas-Práticas-e-Prevenção)
 
 ---
 
@@ -80,7 +80,7 @@ Use por sua conta e risco em ambientes de produção.
 ## ✍️ Autor
 
 **Hercules Rocha**  
-Administrador de Sistemas | Infraestrutura | Virtualização  
+Analista de Redes | Infraestrutura | Virtualização  
 
 ---
 
