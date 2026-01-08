@@ -7,7 +7,7 @@
 ![Standalone](https://img.shields.io/badge/Scope-Standalone%20Node-blueviolet)
 ![No--Corosync](https://img.shields.io/badge/Cluster-No%20Corosync-lightgrey)
 
-Ao me depara com uma erro Server View do Proxmox VE, onde um membro da equipe tentou renomear o PVE, verifiquei **que não é suportada renomeação de node (nó) em produção** quando a tentativa e alterar o hostname do sistema.
+Ao me deparar com um erro visível no Server View do Proxmox VE, onde um membro da equipe tentou renomear o PVE, vivenciamos **que não é suportada renomeação de node (nó) em produção** quando a tentativa e alterar o hostname do sistema.
 Resolvi então documentar as decições e procedimentos que executei para solucionar o problema.
 
 ## 🎯 Objetivo
